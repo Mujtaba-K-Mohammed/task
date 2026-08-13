@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProductHub — DummyJSON Explorer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <div class="header-top">
+          <div class="logo"><span class="logo-badge">P</span> ProductHub</div>
+          <div class="search-wrap">
+            <span class="search-icon">🔍</span>
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search products (e.g. phone, shoes, laptop)..."
+            />
+          </div>
+        </div>
+        <div class="controls">
+          <select id="categorySelect">
+            <option value="">All Categories</option>
+          </select>
+          <select id="sortSelect">
+            <option value="">Sort: Default</option>
+            <option value="title-asc">Title (A–Z)</option>
+            <option value="title-desc">Title (Z–A)</option>
+            <option value="price-asc">Price (Low to High)</option>
+            <option value="price-desc">Price (High to Low)</option>
+            <option value="rating-desc">Rating (High to Low)</option>
+          </select>
+          <span class="result-count" id="resultCount"></span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div id="content"></div>
+      <div class="load-more-wrap" id="loadMoreWrap" style="display: none">
+        <button class="load-more-btn" id="loadMoreBtn">Load More</button>
+      </div>
+    </main>
+
+    <footer>© 2026 Mujtaba Khalid. All rights reserved.</footer>
+
+    <div id="modalRoot"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
